@@ -1,0 +1,150 @@
+@ ---- SECTION 1: BASIC VARIABLES & MATH ----
+say "=== BASIC VARIABLES & MATH ==="
+
+yeet a = 10
+yeet b = 5
+yeet c = a + b
+say "10 + 5 ="
+say c
+
+yeet d = a * b - 3
+say "10 * 5 - 3 ="
+say d
+
+yeet e = a / b
+say "10 / 5 ="
+say e
+
+a = 100
+say "Reassigned a to 100:"
+say a
+
+yeet neg = -15
+yeet sum_with_neg = a + neg
+say "100 + (-15) ="
+say sum_with_neg
+
+@ ---- SECTION 2: STRINGS ----
+say ""
+say "=== STRINGS ==="
+
+yeet name = "Goofy"
+yeet greeting = "Hello"
+say greeting
+say name
+
+yeet empty_str = ""
+say "Empty string:"
+say empty_str
+
+@ ---- SECTION 3: ARRAYS ----
+say ""
+say "=== ARRAYS ==="
+
+yeet mixed_arr = [1, "hello", 3.14, "world", 42]
+say "Mixed array:"
+say mixed_arr
+
+yeet nums = [10, 20, 30, 40, 50]
+say "Number array:"
+say nums
+
+yeet words = ["apple", "banana", "cherry"]
+say "String array:"
+say words
+
+@ ---- SECTION 4: ARRAY INDEXING ----
+say ""
+say "=== ARRAY INDEXING ==="
+
+say "First element of mixed_arr:"
+say mixed_arr[1]
+
+say "Second element of mixed_arr:"
+say mixed_arr[2]
+
+say "Last element of nums:"
+say nums[5]
+
+say "Middle element of words:"
+say words[2]
+
+@ ---- SECTION 5: ARRAY MODIFICATION ----
+say ""
+say "=== ARRAY MODIFICATION ==="
+
+say "Before modification:"
+say words
+
+words[2] = "blueberry"
+say "After modifying index 2:"
+say words
+
+nums[1] = 999
+say "Modified first number to 999:"
+say nums
+
+@ ---- SECTION 6: IF/ELSE (SMASH/BOINK) ----
+say ""
+say "=== IF/ELSE STATEMENTS ==="
+
+yeet x = 15
+yeet y = 25
+
+smash x > 10 do
+    say "X is greater than 10"
+boink
+    say "X is not greater than 10"
+done
+
+smash y < 20 do
+    say "Y is less than 20"
+boink
+    say "Y is not less than 20"
+done
+
+@ ---- SECTION 7: FUNCTIONS ----
+say ""
+say "=== FUNCTIONS ==="
+
+make greet person do
+    say "Hello, " + person + "!"
+done
+
+greet "Goofy Programmer"
+
+make multiply x y do
+    give x * y
+done
+
+yeet product = multiply 6 7
+say "6 * 7 ="
+say product
+
+@ ---- SECTION 8: WHILE LOOPS ----
+say ""
+say "=== WHILE LOOPS ==="
+
+yeet counter = 1
+say "Counting from 1 to 5:"
+loop counter <= 5 do
+    say counter
+    counter = counter + 1
+done
+
+@ ---- SECTION 9: REPEAT LOOPS ----
+say ""
+say "=== REPEAT LOOPS ==="
+
+say "Repeat 3 times:"
+repeat 3 do
+    say "Goofy loop iteration"
+done
+
+@ ---- FINAL SUMMARY ----
+say ""
+say "=== TEST SUMMARY ==="
+say "All core tests completed successfully!"
+say "Goofy Language is working! 🚀"
+
+shutup
